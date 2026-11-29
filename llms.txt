@@ -1,0 +1,22 @@
+# [Nombre de Tu Empresa o Negocio]
+
+> [Descripción en 1–2 frases: qué haces, en qué ciudad/país operas, desde qué precio y cuál es tu diferenciador principal.]
+
+## Datos clave
+- Nombre: [Nombre Comercial]
+- Ubicación: [Ciudad, País]
+- Contacto: WhatsApp [https://wa.me/18090000000] · Correo [hola@tudominio.com]
+- Horario: [Lunes a sábado, 9:00 a. m. – 6:00 p. m.]
+
+## Servicios y precios claros
+- [Servicio 1]: desde [RD$ / USD]
+- [Servicio 2]: desde [RD$ / USD]
+
+## Preguntas frecuentes
+- ¿[Pregunta frecuente #1 de tus clientes]? [Respuesta directa en 2 frases.]
+- ¿[Pregunta frecuente #2]? [Respuesta directa.]
+
+## Páginas principales
+- [Inicio](https://tudominio.com/)
+- [Servicios](https://tudominio.com/servicios/)
+- [Precios](https://tudominio.com/precios/)
